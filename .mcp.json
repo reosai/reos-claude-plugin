@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "reos": {
+      "type": "http",
+      "url": "https://www.reos.ai/api/mcp"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "reos",
+  "owner": {
+    "name": "Flob Inc.",
+    "email": "support@reos.ai"
+  },
+  "description": "The Reos plugin for Claude Code.",
+  "plugins": [
+    {
+      "name": "reos",
+      "source": "./",
+      "description": "Check what customers said and did before you build, set up a study when the evidence is thin, and wire it into your app with the Reos SDK.",
+      "category": "productivity"
+    }
+  ]
+}
