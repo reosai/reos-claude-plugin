@@ -2,7 +2,7 @@
   "name": "reos",
   "displayName": "Reos",
   "version": "1.0.0",
-  "description": "Connects Claude Code to your Reos user research over MCP. Before you build a feature, check what customers said and did, set up a study when the evidence is thin, and wire it into your app with the Reos SDK.",
+  "description": "Connects Claude Code to your customer context in Reos over MCP. Before you build a feature, check what customers said and did, set up a study when the evidence is thin, and wire it into your app with the Reos SDK.",
   "author": {
     "name": "Flob Inc.",
     "email": "support@reos.ai",
